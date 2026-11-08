@@ -516,6 +516,10 @@ h2::after {
   background: linear-gradient(135deg, #312e81, #6366f1 60%, #38bdf8);
 }
 
+.banner-expense {
+  background: linear-gradient(135deg, #312e81, #2563eb 60%, #f59e0b);
+}
+
 .project-body {
   display: flex;
   flex-direction: column;
