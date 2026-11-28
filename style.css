@@ -517,7 +517,11 @@ h2::after {
 }
 
 .banner-expense {
-  background: linear-gradient(135deg, #312e81, #2563eb 60%, #f59e0b);
+  background: linear-gradient(135deg, #0f766e, #14b8a6 60%, #f59e0b);
+}
+
+.banner-gadget {
+  background: linear-gradient(135deg, #7c2d12, #ea580c 60%, #fbbf24);
 }
 
 .project-body {
